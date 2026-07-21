@@ -7,6 +7,8 @@ description: Maintain a dated project decisions log with an every-session upkeep
 
 A decisions log is the dated record of what was decided and why. Its job is to stop two failures: the project forgetting its own reasoning, and a well-meaning person (human or AI) "improving" something that is deliberately the way it is for legal, safety, or values reasons.
 
+This is a *human*-facing record: the official, plain-English account a person reads. It is the canonical home for a decision and its rationale. If the project also gives an AI collaborator a persistent memory (see the **external-mind** skill), that memory *references* this log rather than keeping its own competing copy of why something was decided. When something is a decision and its reasons, it belongs here first.
+
 ## Entry format
 
 One entry per decision, newest context at the top of the file or grouped by theme, whichever the existing log already does. Each entry:

@@ -1,6 +1,6 @@
 ---
 name: external-mind
-description: How to give a Claude collaborator a persistent external memory that survives across sessions, and how to keep it from rotting. Use when setting up long-running project memory, deciding what to write down, or building the habit of curating an AI's notebook.
+description: How to give a Claude collaborator a persistent external memory that survives across sessions, and how to keep it from rotting. Use when setting up long-running project memory or an AI notebook, deciding what to write down and what not to, or building the habit of curating it — and reach for it whenever memory is the problem: the AI keeps forgetting across sessions, notes are going stale or contradicting each other, a wrong old note is being trusted, or you want a self-auditing, append-only memory with human sign-off on anything values-shaped. Distinct from the human-facing decisions-log and project-bible: this is the AI's own working memory, not the project's official record.
 ---
 
 # External Mind
@@ -10,6 +10,8 @@ description: How to give a Claude collaborator a persistent external memory that
 The model does not learn from your conversations. Its weights are frozen. Nothing you say in a session changes the machine; the next session is the same machine reading whatever got written down. So continuity does not live in the model. It lives in an external memory that a fresh instance re-reads each time.
 
 This skill is the discipline of maintaining that external memory well. It is not "teaching Claude to learn" and it is not building consciousness. It is closer to keeping a shared notebook for a brilliant colleague who has no memory of yesterday. Everything the collaboration "remembers" is whatever the notebook holds, and nothing else.
+
+**How this differs from the decisions-log and the project bible (they are not the same store).** The external mind is the *AI's* working memory: a fresh instance reads it to continue mid-thread, and it's structured for that (event-sourced log, projection, self-audit, provenance tags). The **decisions-log** and **project-bible** are *human*-facing records: the official, plain-English account a person — a successor, a co-founder — reads. They overlap on one thing, decisions and their rationale, and the rule for that overlap is: the human-facing decisions-log is the canonical record of a decision and why; the external mind *references* it rather than re-deriving or duplicating it. When in doubt, ask who the reader is. If it's a person inheriting the project, it belongs in the bible or the log. If it's the next AI instance picking up the work, it belongs here.
 
 That has one unforgiving consequence: **a wrong note is not a small error. A fresh instance trusts the notebook completely, because it has nothing else to check it against.** Most of this skill is therefore about keeping the notebook true, not just full.
 
